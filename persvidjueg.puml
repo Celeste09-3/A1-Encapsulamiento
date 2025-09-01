@@ -1,0 +1,20 @@
+@startuml
+class Personaje {
+  - nombre : String
+  - nivel : int
+  + atacar() : void
+}
+
+class Jugador {
+  - clase : String
+  + usarHabilidadEspecial() : void
+}
+
+class Enemigo {
+  - tipo : String
+  + gritar() : void
+}
+
+Personaje <|-- Jugador
+Personaje <|-- Enemigo
+@enduml

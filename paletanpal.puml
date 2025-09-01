@@ -1,0 +1,28 @@
+@startuml
+class Paleta {
+  - sabor : String
+  - precio : float
+  + mostrarInformacion() : void
+  + cambiarPrecio(cantidad: float) : void
+}
+
+class PaletaAgua {
+  - baseAgua : boolean
+  + mostrarBaseAgua() : void
+}
+
+class PaletaCrema {
+  - cremosa : boolean
+  + mostrarTexturaCremosa() : void
+}
+
+class PaletaEspecial {
+  - relleno : String
+  + mostrarRelleno() : void
+  + aplicarDescuento(porcentaje: float) : void
+}
+
+Paleta <|-- PaletaAgua
+Paleta <|-- PaletaCrema
+PaletaCrema <|-- PaletaEspecial
+@enduml
